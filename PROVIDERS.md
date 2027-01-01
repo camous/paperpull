@@ -144,6 +144,7 @@ telecoms, payroll systems, and retailers real people actually use.
 | [`wealthfront`](apps/wealthfront) | Wealthfront | United States | Statements, tax docs | Brokerage |
 | [`welcomelink`](apps/welcomelink) | WelcomeLink e-Statements (HOA managers: FirstService Residential, Brown Community Management) | United States | HOA account e-Statements from estatements.welcomelink.com, the portal several community association managers send homeowners to. Run on a FirstService Residential account. UNTESTED for other managers, one property per sign-in. | Bills and utilities |
 | [`ziply`](apps/ziply) | Ziply Fiber | United States | Monthly internet bills, the whole history My Account lists, from the page's own billStatements query asked from inside the signed-in page, nothing clicked. One account at a time. Built and run on a contributor's own account, 17 bills | Telecom |
+| [`nexity`](apps/nexity) | Nexity (Mon espace immo) | France | Comptes rendus de gérance, avis d'échéance, leases and property diagnostics of each management contract, from Mon espace immo, the client space of Lamy, Oralia and Richardière, read through the portal's own API with nothing clicked. Contributed by @camous. Tested on the contributor's landlord management contract | Property manager |
 
 ## Requested / in progress
 

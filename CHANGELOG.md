@@ -11,6 +11,10 @@ All notable changes to PaperPull are recorded here. Versioning follows
 
 ### Added
 
+- **Nexity (Mon espace immo), for landlords of Lamy, Oralia and Richardière.**
+  Downloads comptes rendus de gérance, avis d'échéance, leases and property
+  diagnostics of each management contract. Read through the portal's own API
+  from inside the page; nothing is clicked.
 - **Your own names for the kinds of document, set once for every provider
   (#300, thanks @MelleD).** The File names page has a box for each kind,
   `Kontoauszüge` for `Statement` say, and saves the names for every provider

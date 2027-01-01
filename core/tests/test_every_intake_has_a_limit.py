@@ -104,6 +104,9 @@ NOT_A_DOCUMENT = {
         "against the limit as it comes",
     ("core/paperpull_core/testkit.py", "sample_pdf", "pdf"):
         "a stand-in PDF a test writes, never one read in",
+    ("apps/nexity/nexity_docs.py", "_split_bundle", "zip"):
+        "a lease and its annexes, read only after receipt_pdf.list_zip held the "
+        "archive to open_zip's limits",
     ("gui/app.py", "_history_upload", "decode"):
         "a history export sent to the panel, held to HISTORY_MAX_BYTES as it "
         "streams in and read under tools/migrate.py's own limits",

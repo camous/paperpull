@@ -80,6 +80,7 @@
     "navyfederal": {"gets": "Account statements", "group": "banks"},
     "nelnet": {"gets": "Student loan statements, 1098-E and notices", "group": "loans"},
     "netbenefits": {"gets": "401(k) statements, quarterly or monthly", "group": "investing"},
+    "nexity": {"gets": "Comptes rendus de gérance, avis d'échéance, leases and diagnostics", "group": "bills", "note": "Mon espace immo, for Lamy, Oralia and Richardière landlords. Management contracts only"},
     "newrez": {"gets": "Mortgage statements, escrow analysis, 1098", "group": "loans"},
     "officedepot": {"gets": "Receipts", "group": "shopping", "tested": false, "shell": true, "note": "Not built yet, it opens the site for you to sign in and nothing more"},
     "oneandone": {"gets": "Invoices (Rechnungen) from the archive", "group": "bills", "tested": false},
