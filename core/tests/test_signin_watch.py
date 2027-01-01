@@ -363,7 +363,7 @@ signin_watch._READ_READY_CDP_JS = %r + signin_watch._READ_READY_CDP_JS
 # front page, the only address their requests name, so they name no page to
 # tell a sign-in by until a recording shows where it is drawn (#369, #370, #371).
 # Rocket Mortgage opens rocket.com, so it waits for a recording too (#387).
-CANNOT_TELL = {"aok", "applecard", "bofa", "check24", "cibc", "cloudflare", "fairfaxwater",
+CANNOT_TELL = {"aok", "applecard", "bofa", "check24", "cibc", "cloudflare", "fairfaxwater", "foncia",
     "welcomelink",
     "municipalonlinepayments",
                "mypay", "paylocity", "officedepot", "progressive", "raisin", "republicservices",

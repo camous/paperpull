@@ -253,6 +253,7 @@ and Rocket Mortgage are first shells waiting for a tester to Record a trip to a 
 | [`wealthfront`](apps/wealthfront) | Wealthfront | United States | Statements, tax docs | |
 | [`welcomelink`](apps/welcomelink) | WelcomeLink e-Statements (FirstService Residential, Brown Community Management and other HOA managers) | United States | Statements | **Untested.** HOA e-Statements, one property per sign-in. |
 | [`ziply`](apps/ziply) | Ziply Fiber | United States | Monthly internet bills, the whole history My Account lists | **Built and run on a contributor's own account, 17 bills listed and the newest saved by a Pilot.** The page's own bill-list query asked for every bill, each PDF fetched from inside the signed-in page, nothing clicked. One account at a time |
+| [`foncia`](apps/foncia) | Foncia (MyFoncia) | France | Appels de fonds, décomptes de charges, AG minutes, comptes rendus de gérance, tax and lease documents, invoices | **Contributed by [@camous](https://github.com/camous), tested on the contributor's co-owner and landlord accounts.** MyFoncia's own API from inside the page, nothing clicked, PDFs only |
 
 </details>
 

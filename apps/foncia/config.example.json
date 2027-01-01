@@ -1,0 +1,30 @@
+{
+  "owner": "",
+  "owner_in_filename": false,
+  "output_dir": ".",
+  "profile_dir": "./foncia-browser-profile",
+  "cdp_url": "http://127.0.0.1:9353",
+  "document_types": [
+    "Statement",
+    "Fund Call",
+    "Rent Notice",
+    "Charges Statement",
+    "General Assembly",
+    "Management Report",
+    "Tax Document",
+    "Invoice",
+    "Lease",
+    "Contract",
+    "Building Document",
+    "Works",
+    "Other Document"
+  ],
+  "default_start_date": "",
+  "min_pdf_bytes": 2000,
+  "max_path_length": 240,
+  "delay_min_seconds": 2.5,
+  "delay_max_seconds": 5.0,
+  "pilot_count": 5,
+  "browser": "auto",
+  "refuse_wrong_documents": true
+}
