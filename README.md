@@ -253,6 +253,7 @@ and Rocket Mortgage are first shells waiting for a tester to Record a trip to a 
 | [`wealthfront`](apps/wealthfront) | Wealthfront | United States | Statements, tax docs | |
 | [`welcomelink`](apps/welcomelink) | WelcomeLink e-Statements (FirstService Residential, Brown Community Management and other HOA managers) | United States | Statements | **Untested.** HOA e-Statements, one property per sign-in. |
 | [`ziply`](apps/ziply) | Ziply Fiber | United States | Monthly internet bills, the whole history My Account lists | **Built and run on a contributor's own account, 17 bills listed and the newest saved by a Pilot.** The page's own bill-list query asked for every bill, each PDF fetched from inside the signed-in page, nothing clicked. One account at a time |
+| [`ccf`](apps/ccf) | CCF (Crédit Commercial de France) | France | Bank statements, IFU and tax documents, contracts, and PEA trade notices, coupons and valuations | **Contributed by [@camous](https://github.com/camous), tested on the contributor's bank accounts and PEA.** The bank's document safe and its Bourse site, each read through its own API from inside its tab, nothing clicked |
 
 </details>
 
