@@ -18,6 +18,7 @@ AFTER_AUDIT = [
     "huntington",
     "oneandone",
     "ottonova",
+    "moncompteimmo",
 ]
 
 

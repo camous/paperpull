@@ -253,6 +253,7 @@ and Rocket Mortgage are first shells waiting for a tester to Record a trip to a 
 | [`wealthfront`](apps/wealthfront) | Wealthfront | United States | Statements, tax docs | |
 | [`welcomelink`](apps/welcomelink) | WelcomeLink e-Statements (FirstService Residential, Brown Community Management and other HOA managers) | United States | Statements | **Untested.** HOA e-Statements, one property per sign-in. |
 | [`ziply`](apps/ziply) | Ziply Fiber | United States | Monthly internet bills, the whole history My Account lists | **Built and run on a contributor's own account, 17 bills listed and the newest saved by a Pilot.** The page's own bill-list query asked for every bill, each PDF fetched from inside the signed-in page, nothing clicked. One account at a time |
+| [`moncompteimmo`](apps/moncompteimmo) | Mon Compte Immo (Gest & Loc and other property managers) | France | Comptes rendus de gestion, acomptes, leases, invoices and insurance certificates | **Contributed by [@camous](https://github.com/camous), tested on the contributor's owner's mandate at Gest & Loc.** The portal's documents table read through the browser, nothing clicked |
 
 </details>
 
