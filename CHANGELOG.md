@@ -11,6 +11,12 @@ All notable changes to PaperPull are recorded here. Versioning follows
 
 ### Added
 
+- **Crédit Agricole, the professional space and the Banque Privée space
+  (`creditagricole` and `creditagricolebp`).** Download account statements,
+  invoice and securities statements, IFU tax forms, certificates, contracts
+  and general conditions from the client space's document hub, each app only
+  for its own space and never switching it. Crédit Agricole Paris so far;
+  nothing is clicked.
 - **Your own names for the kinds of document, set once for every provider
   (#300, thanks @MelleD).** The File names page has a box for each kind,
   `Kontoauszüge` for `Statement` say, and saves the names for every provider

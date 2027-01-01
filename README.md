@@ -253,6 +253,8 @@ and Rocket Mortgage are first shells waiting for a tester to Record a trip to a 
 | [`wealthfront`](apps/wealthfront) | Wealthfront | United States | Statements, tax docs | |
 | [`welcomelink`](apps/welcomelink) | WelcomeLink e-Statements (FirstService Residential, Brown Community Management and other HOA managers) | United States | Statements | **Untested.** HOA e-Statements, one property per sign-in. |
 | [`ziply`](apps/ziply) | Ziply Fiber | United States | Monthly internet bills, the whole history My Account lists | **Built and run on a contributor's own account, 17 bills listed and the newest saved by a Pilot.** The page's own bill-list query asked for every bill, each PDF fetched from inside the signed-in page, nothing clicked. One account at a time |
+| [`creditagricole`](apps/creditagricole) | Crédit Agricole (professional space) | France | Relevés de compte, invoice and securities statements, IFU tax forms, contracts | **Contributed by [@camous](https://github.com/camous), tested on the contributor's own sign-in at Crédit Agricole Paris.** The professional space; `creditagricolebp` reads the Banque Privée one. Nothing clicked |
+| [`creditagricolebp`](apps/creditagricolebp) | Crédit Agricole (Banque Privée space) | France | Relevés de compte, savings and securities statements, tax forms, contracts | **Contributed by [@camous](https://github.com/camous), tested on the contributor's own sign-in at Crédit Agricole Paris.** The Banque Privée space; `creditagricole` reads the professional one. Nothing clicked |
 
 </details>
 

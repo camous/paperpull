@@ -1,0 +1,13 @@
+{
+  "_comment": "Editable rules for Crédit Agricole documents. A document's kind comes from the hub's type and category (creditagricolebp_site.kind_of) and its file name summary from its own name, so only skip_patterns is read: a title matching one is left out of every run.",
+  "tax_rules": [],
+  "insurance_rules": [],
+  "statement_rules": [],
+  "skip_patterns": [
+    "conditions\\s+g[ée]n[ée]rales",
+    "politique\\s+de\\s+confidentialit[ée]",
+    "\\bnewsletter\\b",
+    "\\bpublicit[ée]\\b",
+    "\\boffres?\\b"
+  ]
+}
