@@ -18,6 +18,8 @@ AFTER_AUDIT = [
     "huntington",
     "oneandone",
     "ottonova",
+    "creditagricole",
+    "creditagricolebp",
 ]
 
 

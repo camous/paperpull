@@ -43,6 +43,8 @@
     "comdirect": {"gets": "Account statements, securities documents and tax certificates", "group": "banks", "tested": false, "note": "Open the PostBox in the signed-in window. Unread documents wait until you open them"},
     "consorsbank": {"gets": "Statements, securities documents and tax certificates", "group": "banks", "tested": false, "note": "Not run on an account yet. Reads each Online-Archiv you open, unread documents wait"},
     "costco": {"gets": "Warehouse, gas, pharmacy and costco.com receipts", "group": "shopping", "note": "Tested on one membership so far"},
+    "creditagricole": {"gets": "Relevés de compte, invoice and securities statements, IFU tax forms, contracts", "group": "banks", "note": "Crédit Agricole Paris, the professional space"},
+    "creditagricolebp": {"gets": "Relevés de compte, savings and securities statements, tax forms, contracts", "group": "banks", "note": "Crédit Agricole Paris, the Banque Privée space"},
     "direkt1822": {"gets": "Account and card statements, tax documents and confirmations", "group": "banks", "note": "Tested on one account so far. Conversations stay unopened, as opening marks them read"},
     "discoverbank": {"gets": "Checking and savings statements", "group": "banks", "note": "Tested on checking and savings. For a Discover credit card, choose Discover"},
     "discovercard": {"gets": "Credit card statements", "group": "banks", "note": "For a card moved to Capital One, choose Capital One"},

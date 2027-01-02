@@ -1908,7 +1908,7 @@ _NOTHING_TO_TAKE = ("Completed", "No Longer Listed")
 # and PayPal with a report still being made, which is why _settled waits for
 # a second run on another day.
 _LISTS_LEAVE_OUT = frozenset({"aafmaa", "affirm", "ally", "amex", "amfam", "aok", "applecard",
-                              "att", "chase", "check24", "comdirect", "discoverbank", "dkb", "golden1",
+                              "att", "chase", "check24", "comdirect", "creditagricole", "creditagricolebp", "discoverbank", "dkb", "golden1",
                               "ibkr", "ing", "sba", "statefarm", "tsp", "wellsfargo"})
 
 
