@@ -11,6 +11,11 @@ All notable changes to PaperPull are recorded here. Versioning follows
 
 ### Added
 
+- **Foncia (MyFoncia), the French property manager.** Downloads appels de
+  fonds, décomptes de charges, assemblées générales, comptes rendus de
+  gérance, tax and lease documents, invoices and the rest, for every account
+  of the sign-in, co-owner, landlord or tenant. Read through MyFoncia's own
+  API from inside the page; nothing is clicked.
 - **Your own names for the kinds of document, set once for every provider
   (#300, thanks @MelleD).** The File names page has a box for each kind,
   `Kontoauszüge` for `Statement` say, and saves the names for every provider
