@@ -11,6 +11,11 @@ All notable changes to PaperPull are recorded here. Versioning follows
 
 ### Added
 
+- **Mon Compte Immo, the portal Gest & Loc and other French property managers
+  share.** Downloads comptes rendus de gestion, owner's payment letters,
+  leases and inventories, invoices, insurance certificates and letters. Every
+  row of the documents table, each PDF asked for by its id; nothing is
+  clicked.
 - **Your own names for the kinds of document, set once for every provider
   (#300, thanks @MelleD).** The File names page has a box for each kind,
   `Kontoauszüge` for `Statement` say, and saves the names for every provider

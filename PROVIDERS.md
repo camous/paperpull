@@ -144,6 +144,7 @@ telecoms, payroll systems, and retailers real people actually use.
 | [`wealthfront`](apps/wealthfront) | Wealthfront | United States | Statements, tax docs | Brokerage |
 | [`welcomelink`](apps/welcomelink) | WelcomeLink e-Statements (HOA managers: FirstService Residential, Brown Community Management) | United States | HOA account e-Statements from estatements.welcomelink.com, the portal several community association managers send homeowners to. Run on a FirstService Residential account. UNTESTED for other managers, one property per sign-in. | Bills and utilities |
 | [`ziply`](apps/ziply) | Ziply Fiber | United States | Monthly internet bills, the whole history My Account lists, from the page's own billStatements query asked from inside the signed-in page, nothing clicked. One account at a time. Built and run on a contributor's own account, 17 bills | Telecom |
+| [`moncompteimmo`](apps/moncompteimmo) | Mon Compte Immo (Gest & Loc and other property managers) | France | Comptes rendus de gestion, owner's payment letters, leases and inventories, invoices, insurance certificates and letters, every row of the documents table, each PDF asked for by its own id with nothing clicked. Contributed by @camous. Tested on the contributor's owner's mandate at Gest & Loc | Property manager |
 
 ## Requested / in progress
 
