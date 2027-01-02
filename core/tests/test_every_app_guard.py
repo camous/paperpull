@@ -418,7 +418,7 @@ _ALLOWLIST_NAMES = {"is_safe_control", "SAFE_DOC_CONTROL_RE", "SAFE_DOC_CONTROL_
 CLICK_NOTHING = {
     "welcomelink",
     "municipalonlinepayments",
-    "affirm", "amazonvisa", "amexbanking", "anthem", "aok", "apple", "bbva", "capitalone", "cetera", "check24", "cibc", "citi", "cloudflare", "consorsbank",
+    "affirm", "amazonvisa", "amexbanking", "anthem", "aok", "apple", "bbva", "capitalone", "ccf", "cetera", "check24", "cibc", "citi", "cloudflare", "consorsbank",
     "direkt1822", "discoverbank", "dkb", "ezpassva", "fedex", "fidelity", "fidelitydirect", "gap", "github", "homedepot", "huntington", "ing", "invest529",
     "irs", "kroger", "lowes", "marinwater", "mbna", "myecp", "mypay", "netbenefits", "nwnatural", "officedepot", "oneandone", "optum", "ottonova",
     "paylocity", "poppins", "portlandgeneral", "progressive", "raisin", "renaultbank", "rocketmortgage", "samsclub", "scalable", "schwab", "sdge", "sonic", "strike", "stripe", "traderepublic", "tsp", "tualatin", "uber", "ubiquiti",

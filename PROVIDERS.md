@@ -144,6 +144,7 @@ telecoms, payroll systems, and retailers real people actually use.
 | [`wealthfront`](apps/wealthfront) | Wealthfront | United States | Statements, tax docs | Brokerage |
 | [`welcomelink`](apps/welcomelink) | WelcomeLink e-Statements (HOA managers: FirstService Residential, Brown Community Management) | United States | HOA account e-Statements from estatements.welcomelink.com, the portal several community association managers send homeowners to. Run on a FirstService Residential account. UNTESTED for other managers, one property per sign-in. | Bills and utilities |
 | [`ziply`](apps/ziply) | Ziply Fiber | United States | Monthly internet bills, the whole history My Account lists, from the page's own billStatements query asked from inside the signed-in page, nothing clicked. One account at a time. Built and run on a contributor's own account, 17 bills | Telecom |
+| [`ccf`](apps/ccf) | CCF (Crédit Commercial de France) | France | Account and savings statements, IFU and other tax documents, fee statements, contracts and letters from the bank's document safe, and for each securities account the avis d'opéré, coupons, valuations and statements from its Bourse site, which the run opens itself as the bank's menu does, nothing clicked. Contributed by @camous. Tested on the contributor's bank accounts and PEA | Bank / brokerage |
 
 ## Requested / in progress
 

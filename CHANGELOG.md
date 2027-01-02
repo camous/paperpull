@@ -11,6 +11,11 @@ All notable changes to PaperPull are recorded here. Versioning follows
 
 ### Added
 
+- **CCF (Crédit Commercial de France).** Downloads statements, IFU and other
+  tax documents, fee statements, contracts and letters from the bank's
+  document safe, and trade notices, coupons, valuations and statements of each
+  securities account from its Bourse site, which the run opens itself. Read
+  through each site's own API from inside its tab; nothing is clicked.
 - **Your own names for the kinds of document, set once for every provider
   (#300, thanks @MelleD).** The File names page has a box for each kind,
   `Kontoauszüge` for `Statement` say, and saves the names for every provider
